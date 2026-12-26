@@ -52,3 +52,5 @@ npm install && npm run build
 All sales and costs are made up (`config.yml`). I had no company data. A real kitchen is busy at 6 pm, and looking at the jar needs a person or a scale that does it on time. A real trial would start in five stores with a simple count: cups cooked, cups thrown out, and how often a drink was refused.
 
 A practice project by Harsh Paswan. Not connected to any company.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
