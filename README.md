@@ -1,5 +1,7 @@
 # Four good hours
 
+> **How many bubble tea pearls should each store cook?** Looking at the jar and cooking smaller pots throws out 10 cups a day instead of 39.
+
 Cooked tapioca pearls take an hour to make and stay soft for about four. A bubble tea store that cooks too few turns people away. One that cooks too many throws them out. How much should each store cook, and when?
 
 **[Open the tea counter](https://harshpaswanpro.github.io/four-good-hours/)**
